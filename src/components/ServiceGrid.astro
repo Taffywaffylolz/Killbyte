@@ -1,0 +1,63 @@
+<section id="services" class="container section fade-in">
+  <div class="section-head">
+    <h2>What we do</h2>
+    <p>Focused capabilities that move a product from idea to launch with minimal friction.</p>
+  </div>
+  <div class="grid">
+    <article>
+      <h3>Web Experiences</h3>
+      <p>High-performance Astro builds with thoughtful copy hierarchy and clear interaction paths.</p>
+    </article>
+    <article>
+      <h3>Product Design</h3>
+      <p>Interface systems that align engineering effort with user behavior and business priorities.</p>
+    </article>
+    <article>
+      <h3>AI Automation</h3>
+      <p>Practical AI workflows for support, lead handling, and internal operations that reduce manual load.</p>
+    </article>
+  </div>
+</section>
+
+<style>
+  .section {
+    padding: 2.4rem 0;
+  }
+
+  .section-head h2 {
+    margin: 0;
+    font-size: clamp(1.5rem, 4vw, 2.3rem);
+  }
+
+  .section-head p {
+    margin: 0.6rem 0 0;
+    color: var(--muted);
+    max-width: 52ch;
+  }
+
+  .grid {
+    margin-top: 1.4rem;
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  }
+
+  article {
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--panel);
+    padding: 1.25rem;
+    box-shadow: var(--shadow);
+  }
+
+  article h3 {
+    margin-top: 0;
+    font-size: 1.08rem;
+  }
+
+  article p {
+    margin-bottom: 0;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+</style>

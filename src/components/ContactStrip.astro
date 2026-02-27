@@ -1,0 +1,53 @@
+<section id="contact" class="container contact fade-in">
+  <div>
+    <h2>Ready to upgrade your website?</h2>
+    <p>Tell us what you're shipping next and we'll map a practical execution plan.</p>
+  </div>
+  <a href="mailto:hello@killbyte.studio">hello@killbyte.studio</a>
+</section>
+
+<footer class="container footer">
+  <p>© {new Date().getFullYear()} Killbyte. Built with Astro.</p>
+</footer>
+
+<style>
+  .contact {
+    margin: 2.7rem auto;
+    border-radius: var(--radius);
+    border: 1px solid var(--line);
+    padding: 1.4rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem;
+    align-items: center;
+    background: var(--panel);
+  }
+
+  .contact h2 {
+    margin: 0;
+    font-size: clamp(1.35rem, 3.5vw, 2rem);
+  }
+
+  .contact p {
+    margin: 0.5rem 0 0;
+    color: var(--muted);
+  }
+
+  .contact a {
+    padding: 0.75rem 1.05rem;
+    border-radius: 999px;
+    background: rgba(123, 157, 255, 0.2);
+    border: 1px solid rgba(123, 157, 255, 0.55);
+    font-weight: 600;
+  }
+
+  .footer {
+    padding-bottom: 2rem;
+  }
+
+  .footer p {
+    color: #7f87a3;
+    font-size: 0.88rem;
+  }
+</style>
